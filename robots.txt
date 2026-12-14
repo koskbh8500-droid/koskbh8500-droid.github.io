@@ -1,0 +1,4 @@
+User-agent: *
+Allow: /
+
+Sitemap: https://koskbh8500-droid.github.io/sitemap.xml
