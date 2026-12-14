@@ -1,0 +1,534 @@
+<!DOCTYPE html>
+<html lang="ko" data-wide>
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover" />
+  <title>중부공인중개사사무소</title>
+  <meta name="description" content="충주기업도시·메가폴리스·첨단·동충주·드림파크 산업단지 공장·창고·제조업소·공장용지 및 서충주신도시 시그니처시티 오피스텔 매매·임대 전문 중개" />
+  <style>
+    :root {
+      --navy: #0f2942;
+      --navy-deep: #091a2c;
+      --navy-soft: #1a3f63;
+      --gold: #c99738;
+      --gold-soft: #f3d082;
+      --bg: #f6f8fb;
+      --card: #ffffff;
+      --text: #1f2937;
+      --muted: #64748b;
+      --line: #e2e8f0;
+      --tag-bg: #e8eff6;
+    }
+    * { box-sizing: border-box; margin: 0; padding: 0; }
+    body {
+      font-family: 'Pretendard', -apple-system, BlinkMacSystemFont, 'Apple SD Gothic Neo', sans-serif;
+      color: var(--text);
+      background: var(--bg);
+      line-height: 1.65;
+      -webkit-font-smoothing: antialiased;
+      padding-bottom: env(safe-area-inset-bottom);
+      overflow-x: hidden;
+    }
+    a { color: inherit; text-decoration: none; }
+    img { display: block; max-width: 100%; }
+    .container {
+      max-width: 1040px;
+      margin: 0 auto;
+      padding: 0 18px;
+    }
+
+    /* Header */
+    header {
+      background: rgba(255, 255, 255, 0.96);
+      border-bottom: 1px solid var(--line);
+      position: sticky;
+      top: 0;
+      z-index: 50;
+      backdrop-filter: blur(8px);
+    }
+    .nav {
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      gap: 10px;
+      min-height: 60px;
+      padding: 8px 0;
+    }
+    .brand {
+      font-size: 17px;
+      font-weight: 800;
+      color: var(--navy);
+      letter-spacing: -0.02em;
+      line-height: 1.3;
+    }
+    .brand span {
+      display: inline-block;
+      color: var(--gold);
+      font-weight: 700;
+      font-size: 12px;
+      margin-left: 6px;
+    }
+    .nav-cta {
+      background: var(--navy);
+      color: #fff;
+      padding: 9px 14px;
+      border-radius: 8px;
+      font-size: 13px;
+      font-weight: 700;
+      white-space: nowrap;
+      flex-shrink: 0;
+    }
+
+    /* Hero */
+    .hero {
+      background: linear-gradient(135deg, var(--navy-deep) 0%, var(--navy) 65%, var(--navy-soft) 100%);
+      color: #fff;
+      padding: 48px 0 44px;
+    }
+    .badge {
+      display: inline-block;
+      background: rgba(201, 151, 56, 0.18);
+      color: var(--gold-soft);
+      border: 1px solid rgba(201, 151, 56, 0.45);
+      padding: 5px 12px;
+      border-radius: 999px;
+      font-size: 12px;
+      font-weight: 700;
+      margin-bottom: 14px;
+    }
+    .hero h1 {
+      font-size: clamp(24px, 5vw, 40px);
+      font-weight: 800;
+      line-height: 1.32;
+      letter-spacing: -0.03em;
+      margin-bottom: 14px;
+    }
+    .hero p {
+      font-size: 15px;
+      color: #d6dfeb;
+      max-width: 680px;
+      margin-bottom: 24px;
+    }
+    .hero-actions {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 10px;
+    }
+    .btn-primary {
+      background: var(--gold);
+      color: #111827;
+      padding: 12px 18px;
+      border-radius: 10px;
+      font-weight: 800;
+      font-size: 14px;
+      display: inline-flex;
+      align-items: center;
+      gap: 6px;
+    }
+    .btn-outline {
+      border: 1px solid rgba(255, 255, 255, 0.35);
+      color: #fff;
+      padding: 12px 18px;
+      border-radius: 10px;
+      font-weight: 700;
+      font-size: 14px;
+      display: inline-flex;
+      align-items: center;
+      gap: 6px;
+    }
+
+    /* Sections */
+    section { padding: 40px 0; }
+    .sec-title {
+      font-size: 21px;
+      font-weight: 800;
+      color: var(--navy);
+      letter-spacing: -0.02em;
+      margin-bottom: 6px;
+    }
+    .sec-sub {
+      color: var(--muted);
+      font-size: 14px;
+      margin-bottom: 20px;
+    }
+
+    .grid-2 {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(240px, 1fr));
+      gap: 14px;
+    }
+    .card {
+      background: var(--card);
+      border: 1px solid var(--line);
+      border-radius: 14px;
+      overflow: hidden;
+      box-shadow: 0 2px 10px rgba(15, 41, 66, 0.04);
+      min-width: 0;
+    }
+    .card-body {
+      padding: 18px 20px 20px;
+    }
+    .card-thumb {
+      width: 100%;
+      aspect-ratio: 16 / 9;
+      object-fit: cover;
+      background: #e2e8f0;
+    }
+    .card-tag {
+      display: inline-block;
+      font-size: 12px;
+      font-weight: 700;
+      color: var(--navy);
+      background: var(--tag-bg);
+      padding: 3px 9px;
+      border-radius: 6px;
+      margin-bottom: 10px;
+    }
+    .card h3 {
+      font-size: 17px;
+      font-weight: 700;
+      margin-bottom: 6px;
+      color: var(--navy);
+    }
+    .card p {
+      font-size: 14px;
+      color: #4b5563;
+    }
+
+    /* Photo Gallery */
+    .gallery-grid {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(160px, 1fr));
+      gap: 10px;
+    }
+    .gallery-item {
+      background: #fff;
+      border: 1px solid var(--line);
+      border-radius: 12px;
+      overflow: hidden;
+      cursor: pointer;
+      text-align: left;
+      padding: 0;
+      font: inherit;
+      color: inherit;
+    }
+    .gallery-item img {
+      width: 100%;
+      aspect-ratio: 16 / 10;
+      object-fit: cover;
+    }
+    .gallery-cap {
+      padding: 9px 11px;
+      font-size: 13px;
+      font-weight: 600;
+      color: var(--navy);
+      line-height: 1.35;
+    }
+
+    /* Lightbox */
+    .lightbox {
+      display: none;
+      position: fixed;
+      inset: 0;
+      background: rgba(9, 26, 44, 0.9);
+      z-index: 100;
+      align-items: center;
+      justify-content: center;
+      flex-direction: column;
+      padding: 20px;
+      gap: 12px;
+    }
+    .lightbox.open { display: flex; }
+    .lightbox img {
+      max-width: 100%;
+      max-height: 75vh;
+      border-radius: 10px;
+      object-fit: contain;
+    }
+    .lightbox-cap {
+      color: #fff;
+      font-size: 14px;
+      font-weight: 600;
+      text-align: center;
+    }
+    .lightbox-close {
+      background: rgba(255, 255, 255, 0.16);
+      color: #fff;
+      border: 1px solid rgba(255, 255, 255, 0.35);
+      padding: 8px 18px;
+      border-radius: 999px;
+      font-size: 14px;
+      font-weight: 700;
+      cursor: pointer;
+    }
+
+    /* YouTube Showcase */
+    .yt-box {
+      background: #fff;
+      border: 1px solid var(--line);
+      border-radius: 14px;
+      padding: 20px;
+      display: flex;
+      flex-direction: column;
+      gap: 14px;
+    }
+    .yt-item {
+      border-bottom: 1px solid var(--line);
+      padding-bottom: 14px;
+    }
+    .yt-item:last-of-type {
+      border-bottom: none;
+      padding-bottom: 0;
+    }
+    .yt-item strong {
+      display: block;
+      font-size: 15px;
+      color: var(--navy);
+      margin-bottom: 3px;
+    }
+    .yt-item span {
+      font-size: 13px;
+      color: var(--muted);
+    }
+    .yt-link {
+      display: inline-block;
+      color: var(--navy);
+      font-weight: 700;
+      font-size: 14px;
+      padding-top: 4px;
+    }
+
+    /* Contact */
+    .info-grid {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(260px, 1fr));
+      gap: 14px;
+    }
+    .info-list {
+      list-style: none;
+      display: flex;
+      flex-direction: column;
+      gap: 10px;
+      font-size: 14px;
+    }
+    .info-list li {
+      display: flex;
+      gap: 10px;
+      align-items: baseline;
+    }
+    .info-list li strong {
+      flex-shrink: 0;
+      width: 86px;
+      color: var(--navy);
+    }
+
+    footer {
+      background: var(--navy-deep);
+      color: #9ca3af;
+      padding: 24px 18px calc(24px + env(safe-area-inset-bottom));
+      font-size: 12px;
+      text-align: center;
+      line-height: 1.7;
+    }
+
+    @media (min-width: 720px) {
+      .hero { padding: 68px 0 60px; }
+      section { padding: 52px 0; }
+      .brand { font-size: 18px; }
+      .gallery-grid { grid-template-columns: repeat(3, 1fr); }
+    }
+  </style>
+</head>
+<body>
+
+  <header>
+    <div class="container nav">
+      <div class="brand">중부부동산 <span>충주 공장·창고·오피스텔</span></div>
+      <a href="tel:043-851-9008" class="nav-cta">043-851-9008</a>
+    </div>
+  </header>
+
+  <section class="hero">
+    <div class="container">
+      <span class="badge">충북 충주시 · 서충주신도시 전문 중개</span>
+      <h1>충주 공장·창고 전문 부동산,<br />중부공인중개사사무소</h1>
+      <p>
+        충주기업도시, 메가폴리스, 첨단산업단지, 동충주산업단지, 드림파크산업단지의 공장, 창고, 제조업소, 공장용지까지 현장영상과 함께 정확하게 중개합니다.<br />
+        서충주신도시 시그니처시티 오피스텔의 매매·임대도 중개하고 있습니다.
+      </p>
+      <div class="hero-actions">
+        <a href="tel:043-851-9008" class="btn-primary">📞 043-851-9008 전화 상담</a>
+        <a href="https://www.youtube.com/@%EC%A4%91%EB%B6%80%EB%B6%80%EB%8F%99%EC%82%B0" target="_blank" rel="noopener" class="btn-outline">▶ 유튜브 매물 영상 보기</a>
+      </div>
+    </div>
+  </section>
+
+  <section>
+    <div class="container">
+      <h2 class="sec-title">주요 취급 분야</h2>
+      <p class="sec-sub">인허가·전력·도로 조건부터 오피스텔 실매물까지 실무 기준으로 꼼꼼히 확인합니다.</p>
+      <div class="grid-2">
+        <div class="card">
+          <img class="card-thumb" src="images/factory-hoist-5t.jpg" alt="5톤 호이스트 설치 제조공장 내부" />
+          <div class="card-body">
+            <span class="card-tag">산업단지</span>
+            <h3>기업도시 · 동충주산단 공장</h3>
+            <p>대형 제조공장, 호이스트·고전력 설비 완비 매물부터 산업단지 내 임대·매매까지 폭넓게 보유하고 있습니다.</p>
+          </div>
+        </div>
+        <div class="card">
+          <img class="card-thumb" src="images/factory-clean.jpg" alt="클린룸 및 식품·제조 작업장 내부" />
+          <div class="card-body">
+            <span class="card-tag">개별입지</span>
+            <h3>식품·제조·2차선 접 공장</h3>
+            <p>식품공장, 도정공장, 제재소 등 업종별 인허가와 상수도·오폐수·대형차량 진입 여부를 맞춰 드립니다.</p>
+          </div>
+        </div>
+        <div class="card">
+          <img class="card-thumb" src="images/warehouse-rack.jpg" alt="파렛트 랙 완비 물류창고 내부" />
+          <div class="card-body">
+            <span class="card-tag">창고 · 토지</span>
+            <h3>물류창고 · 공장용지 매매/임대</h3>
+            <p>고속도로 IC 인접 물류창고, 소형·중형 창고 및 계획관리지역 공장·창고 부지를 안내합니다.</p>
+          </div>
+        </div>
+        <div class="card">
+          <img class="card-thumb" src="images/signaturecity.jpg" alt="서충주신도시 시그니처시티 외관" />
+          <div class="card-body">
+            <span class="card-tag">오피스텔</span>
+            <h3>시그니처시티 오피스텔 매매·임대</h3>
+            <p>서충주신도시 시그니처시티 전 타입 매매·전세·월세 실매물을 빠르게 연결해 드립니다.</p>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section style="padding-top: 8px;">
+    <div class="container">
+      <h2 class="sec-title">현장 매물 사진</h2>
+      <p class="sec-sub">사진을 누르면 크게 보실 수 있습니다.</p>
+      <div class="gallery-grid">
+        <button type="button" class="gallery-item" data-src="images/factory-hoist-5t.jpg" data-cap="5톤 호이스트 설치 제조공장">
+          <img src="images/factory-hoist-5t.jpg" alt="5톤 호이스트 설치 제조공장" />
+          <div class="gallery-cap">5톤 호이스트 제조공장</div>
+        </button>
+        <button type="button" class="gallery-item" data-src="images/factory-hoist-yellow.jpg" data-cap="대형 호이스트 · 고층 제조동">
+          <img src="images/factory-hoist-yellow.jpg" alt="대형 호이스트 고층 제조동" />
+          <div class="gallery-cap">대형 호이스트 고층 제조동</div>
+        </button>
+        <button type="button" class="gallery-item" data-src="images/factory-hoist-28t.jpg" data-cap="2.8톤 호이스트 완비 공장">
+          <img src="images/factory-hoist-28t.jpg" alt="2.8톤 호이스트 완비 공장" />
+          <div class="gallery-cap">2.8톤 호이스트 완비 공장</div>
+        </button>
+        <button type="button" class="gallery-item" data-src="images/factory-wide.jpg" data-cap="기둥 없는 넓은 공장·창고">
+          <img src="images/factory-wide.jpg" alt="기둥 없는 넓은 공장 창고" />
+          <div class="gallery-cap">기둥 없는 넓은 공장·창고</div>
+        </button>
+        <button type="button" class="gallery-item" data-src="images/factory-clean.jpg" data-cap="클린룸 · 식품·정밀제조 작업장">
+          <img src="images/factory-clean.jpg" alt="클린룸 식품 정밀제조 작업장" />
+          <div class="gallery-cap">클린룸 · 식품·제조 작업장</div>
+        </button>
+        <button type="button" class="gallery-item" data-src="images/warehouse-rack.jpg" data-cap="파렛트 랙 완비 물류창고">
+          <img src="images/warehouse-rack.jpg" alt="파렛트 랙 완비 물류창고" />
+          <div class="gallery-cap">파렛트 랙 완비 물류창고</div>
+        </button>
+        <button type="button" class="gallery-item" data-src="images/signaturecity.jpg" data-cap="서충주신도시 시그니처시티 오피스텔">
+          <img src="images/signaturecity.jpg" alt="서충주신도시 시그니처시티 오피스텔" />
+          <div class="gallery-cap">서충주 시그니처시티</div>
+        </button>
+      </div>
+    </div>
+  </section>
+
+  <section style="padding-top: 8px;">
+    <div class="container">
+      <h2 class="sec-title">유튜브 '중부부동산' 주요 매물</h2>
+      <p class="sec-sub">현장을 직접 촬영한 영상으로 먼저 확인해 보세요.</p>
+      <div class="yt-box">
+        <div class="yt-item">
+          <strong>[충주공장매매] 2차선 도로접 · 깨끗하고 튼튼한 공장</strong>
+          <span>고속도로 IC 인접 · 충주시 공장·창고 매매</span>
+        </div>
+        <div class="yt-item">
+          <strong>[충주공장매매] 동충주산업단지와 동충주IC 인근 대형공장</strong>
+          <span>토지면적 22,315㎡ · 산업단지 인근 대형 사업장</span>
+        </div>
+        <div class="yt-item">
+          <strong>[충주공장매매] 초특가 급매 · 식품공장·도정공장·제재소 가능</strong>
+          <span>토지면적 5,552㎡ · 공장용지 4,122㎡</span>
+        </div>
+        <div>
+          <a href="https://www.youtube.com/@%EC%A4%91%EB%B6%80%EB%B6%80%EB%8F%99%EC%82%B0" target="_blank" rel="noopener" class="yt-link">
+            👉 유튜브 @중부부동산 전체 매물 보러 가기 →
+          </a>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section style="padding-top: 8px;">
+    <div class="container">
+      <h2 class="sec-title">사무소 안내 및 문의</h2>
+      <p class="sec-sub">방문 전 전화 주시면 원하시는 조건의 매물을 미리 준비해 드립니다.</p>
+      <div class="info-grid">
+        <div class="card">
+          <div class="card-body">
+            <ul class="info-list">
+              <li><strong>상호명</strong><span>중부공인중개사사무소</span></li>
+              <li><strong>대표</strong><span>김옥선</span></li>
+              <li><strong>등록번호</strong><span>3804-160</span></li>
+              <li><strong>대표전화</strong><span>043-851-9008</span></li>
+              <li><strong>휴대폰</strong><span>010-3433-9015</span></li>
+              <li><strong>주소</strong><span>충북 충주시 주덕읍 기업도시2로 152, 120호</span></li>
+              <li><strong>유튜브</strong><span>@중부부동산</span></li>
+            </ul>
+          </div>
+        </div>
+        <div class="card" style="display: flex; flex-direction: column; justify-content: center;">
+          <div class="card-body" style="display: flex; flex-direction: column; gap: 12px;">
+            <h3 style="margin-bottom: 0;">매물 접수 · 중개 문의</h3>
+            <p>충주 공장·창고 매매·임대 의뢰나 현장 안내, 시그니처시티 오피스텔은 전화로 편하게 연락 주세요.</p>
+            <div style="display: flex; gap: 10px; flex-wrap: wrap;">
+              <a href="tel:043-851-9008" class="btn-primary" style="padding: 10px 16px;">📞 전화 걸기</a>
+              <a href="https://place.map.kakao.com/1439138825" target="_blank" rel="noopener" class="nav-cta" style="background: #374151; padding: 10px 16px;">📍 카카오맵 위치 보기</a>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <footer>
+    <div class="container">
+      중부공인중개사사무소 · 대표 김옥선<br />
+      개설등록번호 3804-160<br />
+      충청북도 충주시 주덕읍 기업도시2로 152, 120호<br />
+      Tel. 043-851-9008 · 010-3433-9015
+    </div>
+  </footer>
+
+  <div class="lightbox" id="lightbox" role="dialog" aria-modal="true">
+    <img id="lightboxImg" src="" alt="" />
+    <div class="lightbox-cap" id="lightboxCap"></div>
+    <button type="button" class="lightbox-close" id="lightboxClose">닫기</button>
+  </div>
+
+  <script>
+    const lb = document.getElementById('lightbox');
+    const lbImg = document.getElementById('lightboxImg');
+    const lbCap = document.getElementById('lightboxCap');
+    document.querySelectorAll('.gallery-item').forEach((btn) => {
+      btn.addEventListener('click', () => {
+        lbImg.src = btn.dataset.src;
+        lbImg.alt = btn.dataset.cap;
+        lbCap.textContent = btn.dataset.cap;
+        lb.classList.add('open');
+      });
+    });
+    document.getElementById('lightboxClose').addEventListener('click', () => lb.classList.remove('open'));
+    lb.addEventListener('click', (e) => { if (e.target === lb) lb.classList.remove('open'); });
+  </script>
+
+</body>
+</html>
