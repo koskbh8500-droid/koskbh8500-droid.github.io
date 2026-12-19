@@ -139,9 +139,10 @@
   .hero-stats{
     margin-top:44px;display:flex;flex-wrap:wrap;gap:0;
     background:rgba(8,22,44,.62);border:1px solid rgba(255,255,255,.22);
-    border-radius:16px;backdrop-filter:blur(8px);max-width:760px;overflow:hidden;
+    border-radius:16px;backdrop-filter:blur(8px);max-width:920px;overflow:hidden;
   }
-  .hero-stats div{flex:1 1 150px;min-width:0;padding:16px 20px}
+  .hero-stats div{flex:1 1 140px;min-width:0;padding:16px 20px}
+  .hero-stats div.wide{flex:1.7 1 220px}
   .hero-stats div+div{border-left:1px solid rgba(255,255,255,.16)}
   .hero-stats b{display:block;font-size:26px;font-weight:900;line-height:1.15}
   .hero-stats b small{font-size:15px;font-weight:800;color:#ffb287}
@@ -150,7 +151,10 @@
     .hero-in{padding-top:48px;padding-bottom:40px}
     .hero h1{font-size:30px}
     .hero::after{background:linear-gradient(180deg, rgba(7,20,40,.72), rgba(7,20,40,.45) 55%, rgba(7,20,40,.72))}
-    .hero-stats div{flex:1 1 30%;padding:13px 14px}
+    .hero-stats div{flex:1 1 40%;padding:13px 14px}
+    .hero-stats div.wide{flex:1 1 40%}
+    .hero-stats div:nth-child(3){border-left:none}
+    .hero-stats div:nth-child(n+3){border-top:1px solid rgba(255,255,255,.16)}
     .hero-stats b{font-size:21px}
   }
 
@@ -536,7 +540,8 @@
     <div class="hero-stats" aria-label="매물 현황">
       <div><b>8<small> 건</small></b><span>공장·용지 매매</span></div>
       <div><b>2<small> 건</small></b><span>공장 임대</span></div>
-      <div><b>충북 전역</b><span>충주·진천·음성·제천·괴산·옥천·영동·증평·단양·청주</span></div>
+      <div><b>4<small> 건</small></b><span>오피스텔.원룸</span></div>
+      <div class="wide"><b>충북 전역</b><span>충주·진천·음성·제천·괴산·옥천·영동·증평·단양·청주</span></div>
     </div>
   </div>
 </div>
