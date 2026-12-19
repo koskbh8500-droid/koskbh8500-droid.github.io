@@ -1,4 +1,4 @@
 User-agent: *
 Allow: /
 
-Sitemap: https://koskbh8500-droid.github.io/sitemap.xml
+Sitemap: https://jungbubudongsan.co.kr/sitemap.xml
