@@ -723,7 +723,64 @@
 .summary-list{margin:8px 0 32px;padding:0;list-style:none}
 .summary-list li{border-bottom:1px solid var(--line,#e5e5e5)}
 .summary-list a{display:flex;justify-content:space-between;gap:12px;padding:12px 4px;text-decoration:none;color:inherit;flex-wrap:wrap}
-</style></head>
+</style>
+<style>
+  /* 카테고리 페이지: 매물 카드가 첫 화면에 보이도록 히어로를 압축 (2026-12-24)
+     디자인·색상·폰트·버튼·전화번호·SEO 요소는 그대로 두고 크기와 여백만 줄인다. */
+  .hero-in{padding-top:14px;padding-bottom:18px}
+  .hero .top-links{margin-bottom:10px;gap:8px;flex-wrap:nowrap}
+  .hero .top-links a{flex:0 1 220px;min-height:44px;padding:8px 16px;font-size:15.5px;gap:8px}
+  .hero .top-links .mark{height:20px}
+  .hero .kicker{font-size:12.5px;padding:4px 11px}
+  .hero h1{margin-top:10px;font-size:clamp(27px,4.6vw,42px);line-height:1.15}
+  .hero h1 br{display:none}
+  .hero p.lead{margin-top:8px;font-size:15.5px;line-height:1.5;max-width:760px}
+  .hero-phone{margin-top:12px;gap:8px 18px}
+  .hero-phone .label{display:none}
+  .hero-phone a.number{display:inline-block;font-size:clamp(23px,3.4vw,32px)}
+  .hero-phone a.mobile-number{margin:0 0 0 12px;font-size:16px}
+  .hero .btn-call{min-height:44px;padding:10px 18px;font-size:15.5px;border-radius:12px}
+  .hero-stats{margin-top:12px;flex-wrap:nowrap;overflow-x:auto;max-width:100%}
+  .hero-stats div{flex:0 0 auto;padding:9px 14px}
+  .hero-stats div.wide{flex:1 1 auto}
+  .hero-stats b{display:inline;font-size:19px}
+  .hero-stats span{margin-left:6px;font-size:12.5px;white-space:nowrap}
+  .regions-in{flex-wrap:nowrap;overflow-x:auto;padding-top:9px;padding-bottom:9px;gap:8px}
+  .regions strong,.regions .chip,.regions-note{flex:0 0 auto;white-space:nowrap}
+  .regions .chip{padding:5px 12px;font-size:13.5px}
+  .regions-note{font-size:13.5px}
+  .filterbar{margin-top:12px;padding:8px 0}
+  .filter-btn{min-height:42px;padding:8px 20px}
+  .viewbar{margin-top:8px}
+  .view-btn{min-height:40px;padding:7px 18px}
+  section{padding-top:22px}
+  .sec-head h2{font-size:clamp(24px,3.2vw,32px)}
+  .grid,.list-rows{margin-top:16px}
+  @media (max-width:640px){
+    .hero-in{padding-top:12px;padding-bottom:16px}
+    .hero .top-links{margin-bottom:10px}
+    .hero .top-links a{flex:1 1 0;width:auto;min-height:44px;padding:8px 8px;font-size:15px}
+    .hero h1{font-size:27px}
+    .hero p.lead{font-size:14.5px}
+    .hero-phone{flex-wrap:nowrap;gap:8px 12px}
+    .hero-phone>div{flex:1 1 auto}
+    .hero-phone a.number{font-size:23px;white-space:nowrap}
+    .hero-phone a.mobile-number{display:block;margin:3px 0 0;font-size:14.5px;white-space:nowrap}
+    .hero .btn-call{flex:0 0 auto;padding:10px 14px}
+    .hero-stats div{flex:0 0 auto;padding:8px 12px}
+    .hero-stats div.wide{flex:0 0 auto}
+    .hero-stats div:nth-child(odd){border-left:1px solid rgba(255,255,255,.16)}
+    .hero-stats div:first-child{border-left:none}
+    .hero-stats div:nth-child(n+3){border-top:none}
+    .hero-stats b{font-size:18px}
+    section{padding-top:16px}
+  }
+  @media (max-width:400px){
+    .hero-phone a.number{font-size:21px}
+    .hero .btn-call{padding:10px 11px;font-size:14.5px}
+  }
+</style>
+</head>
 <body>
 <header class="topbar">
   <div class="wrap topbar-in">
