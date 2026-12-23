@@ -789,7 +789,7 @@
 
     <div class="grid">
       <article class="card">
-        <a class="card-photo" href="#detail-wangam" aria-label="제천 공장용지 사진과 상세 보기"><img loading="lazy" src="images/img-1268583ef7.jpg" alt="제천 공장용지 현장 사진" loading="lazy" /><span class="photo-count">사진 1장</span></a>
+        <a class="card-photo" href="jecheon-factory-land-sale.html" aria-label="제천 공장용지 사진과 상세 보기"><img loading="lazy" src="images/img-1268583ef7.jpg" alt="제천 공장용지 현장 사진" loading="lazy" /><span class="photo-count">사진 1장</span></a>
         <div class="card-top"><span class="badge land">공장용지</span><span class="site-badge industrial">산업단지</span></div>
         <h3>제천 공장용지 매매</h3>
         <p class="price">19억 5,000만원</p>
@@ -798,40 +798,12 @@
           <div><dt>구분</dt><dd>공장용지</dd></div>
         </dl>
         <p class="note">공장 신축용 부지</p>
-        <div class="card-foot"><a class="card-more" href="#detail-wangam">매물 자세히 보기 →</a></div>
+        <div class="card-foot"><a class="card-more" href="jecheon-factory-land-sale.html">매물 자세히 보기 →</a></div>
       </article>
     </div>
   </section>
 </main>
 </div><!-- /list-view -->
-<div id="detail-view" class="wrap hidden">
-<article class="detail hidden" id="detail-wangam" data-title="제천 공장용지 매매 19억 5,000만원 | 중부부동산">
-    <a class="back-btn" href="#" data-back>← 매물 목록으로</a>
-    <div class="detail-card">
-      <div class="badges"><span class="badge land">공장용지</span><span class="site-badge industrial">산업단지</span></div>
-      <h2>제천 공장용지 매매</h2>
-      <p class="price">19억 5,000만원</p>
-      <div class="gallery" data-gallery data-name="제천 공장용지" data-ref=""><div class="gallery-main" data-gallery-main><img loading="lazy" src="images/img-1268583ef7.jpg" alt="제천 공장용지 현장 사진 1" /></div><p class="gallery-cap">현장 사진입니다.</p></div>
-      <dl class="specs">
-        <div><dt>토지 면적</dt><dd>10,214㎡ <small>(약 3,090평)</small></dd></div>
-        <div><dt>지목</dt><dd>공장용지</dd></div>
-        <div><dt>용도지역</dt><dd>일반공업지역</dd></div>
-        <div><dt>입지</dt><dd>산업단지</dd></div>
-        <div><dt>건폐율</dt><dd>80%</dd></div>
-        <div><dt>용적률</dt><dd>350%</dd></div>
-        <div><dt>도로</dt><dd>2차선 도로 접</dd></div>
-        <div><dt>사용 시기</dt><dd>즉시 사용 가능</dd></div>
-      </dl>
-    </div>
-    <a class="back-btn back-btn-bottom" href="#" data-back>← 매물 목록으로</a>
-    <div class="detail-cta">
-      <p>이 매물이 궁금하신가요?<br>전화로 문의해 주세요.</p>
-      <a class="btn-call" href="tel:043-851-9008"><span class="call-number">☎ 043-851-9008</span><span class="call-label">사무실 문의</span></a>
-      <a class="btn-call btn-call-alt" href="tel:010-3433-9015"><span class="call-number">☎ 010-3433-9015</span><span class="call-label">휴대폰 문의</span></a>
-    </div>
-  </article>
-</div>
-
 <footer>
   <div class="wrap">
     <div class="foot-brand">중부부동산<span>공장·창고전문</span></div>
@@ -931,107 +903,14 @@
       });
     });
 
-    /* 매물 상세 보기: #detail-... 해시로 목록/상세 화면을 전환한다 */
-    var listView = document.getElementById("list-view");
-    var detailView = document.getElementById("detail-view");
-    var details = detailView.querySelectorAll(".detail");
-    var defaultTitle = document.title;
-    var inDetail = false;
-    var cameFromList = false;
-    var firstRender = true;
-    var listScroll = 0;
-    if ("scrollRestoration" in history) history.scrollRestoration = "manual";
-
-    function detailIdFromHash() {
-      var h = location.hash.replace(/^#/, "");
-      if (h.indexOf("detail-") !== 0) return null;
-      return document.getElementById(h) ? h : null;
+    /* 옛 #detail-... 해시 링크는 매물 독립 페이지로 이동한다 */
+    var detailPages = {"detail-wangam": "jecheon-factory-land-sale.html"};
+    function redirectOldDetailHash() {
+      var id = location.hash.replace(/^#/, "");
+      if (detailPages[id]) location.replace(detailPages[id]);
     }
-
-    function scrollTopNow() {
-      try { window.scrollTo({ top: 0, behavior: "instant" }); }
-      catch (e) { window.scrollTo(0, 0); }
-    }
-
-    function showDetail(id) {
-      if (!document.getElementById(id)) return;
-      if (!inDetail) {
-        listScroll = window.scrollY;
-        cameFromList = !firstRender;
-      }
-      inDetail = true;
-      listView.classList.add("hidden");
-      detailView.classList.remove("hidden");
-      details.forEach(function (d) {
-        var active = d.id === id;
-        d.classList.toggle("hidden", !active);
-        if (active) document.title = d.getAttribute("data-title") || defaultTitle;
-      });
-      scrollTopNow();
-    }
-
-    function showList(targetId) {
-      var wasDetail = inDetail;
-      inDetail = false;
-      detailView.classList.add("hidden");
-      listView.classList.remove("hidden");
-      document.title = defaultTitle;
-      if (wasDetail) {
-        var target = targetId ? document.getElementById(targetId) : null;
-        if (target) target.scrollIntoView();
-        else {
-          try { window.scrollTo({ top: listScroll, behavior: "instant" }); }
-          catch (e) { window.scrollTo(0, listScroll); }
-        }
-      }
-    }
-
-    function render() {
-      var id = detailIdFromHash();
-      if (id) showDetail(id);
-      else showList(location.hash.replace(/^#/, ""));
-      firstRender = false;
-    }
-
-    /* 해시 이동에만 맡기지 않는다: 일부 인앱 웹뷰·샌드박스 iframe에서는
-       #detail-... 앵커 이동이 막히거나 hashchange가 오지 않아 버튼이
-       눌리지 않은 것처럼 보인다. 클릭 시 상세 화면을 직접 열고,
-       주소 해시는 가능한 경우에만 보조로 맞춘다. */
-    document.querySelectorAll(".card-more, .list-row").forEach(function (a) {
-      a.addEventListener("click", function (e) {
-        var href = a.getAttribute("href") || "";
-        var id = href.replace(/^#/, "");
-        if (id.indexOf("detail-") !== 0) return;
-        e.preventDefault();
-        showDetail(id);
-        firstRender = false;
-        try { history.pushState({ detail: id }, "", "#" + id); } catch (err) {}
-      });
-    });
-
-    document.querySelectorAll("[data-back]").forEach(function (a) {
-      a.addEventListener("click", function (e) {
-        e.preventDefault();
-        showList("");
-        try { history.pushState({}, "", "#top"); } catch (err) {}
-      });
-    });
-
-    /* 상단 메뉴도 상세 화면에서는 목록으로 직접 돌아온 뒤 이동한다 */
-    document.querySelectorAll(".nav a, .brand").forEach(function (a) {
-      a.addEventListener("click", function (e) {
-        if (!inDetail) return;
-        var href = a.getAttribute("href") || "";
-        if (href.indexOf("#") !== 0) return;
-        var id = href.replace(/^#/, "");
-        e.preventDefault();
-        showList(id);
-        try { history.pushState({}, "", "#" + id); } catch (err) {}
-      });
-    });
-
-    window.addEventListener("hashchange", render);
-    render();
+    window.addEventListener("hashchange", redirectOldDetailHash);
+    redirectOldDetailHash();
   })();
 </script>
 <script>

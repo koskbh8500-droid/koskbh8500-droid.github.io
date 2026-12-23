@@ -19,7 +19,7 @@
 - 충주·충북(진천·음성·제천·괴산·청주·증평) 및 전국 공장·창고·산업용지 매매 및 임대
 - 서충주신도시(주덕읍) 시그니처시티 오피스텔 임대
 
-## 홈페이지 주요 매물 요약 (2026-12-23 기준)
+## 홈페이지 주요 매물 요약 (2026-12-24 기준)
 
 ### 충주공장매매 · 음성공장매매 · 공장·창고 매매 (https://jungbubudongsan.co.kr/factory.html)
 - 충주 산업단지 공장 매매 (125억 원): 토지 17,688㎡ / 건물 14,245.18㎡
@@ -33,7 +33,7 @@
 - 충주 공장 매매 (10억 원): 토지 3,992㎡ / 건물 1,078.95㎡
 - 충주 공장 매매 (10억 원): 토지 2,996㎡ / 건물 944.67㎡
 
-- 음성 공장 매매 (16억 원 · 음성공장매매 · 전력 450kW · 호이스트 1.8톤 · 지하수 · 평택제천고속도로 IC 9km · 즉시입주 가능): 토지 7,093㎡ / 건물 1,402.8㎡ · 계획관리지역 · 공장용지
+- 음성 공장 매매 (16억 원 · 음성공장매매 · 전력 450kW · 호이스트 1.8톤 · 위험물창고 1동 · 지하수 · 평택제천고속도로 음성IC 9km · 즉시입주 가능): 토지 7,093㎡ / 건물 1,402.8㎡ · 계획관리지역 · 공장용지
 
 ### 충주공장임대 · 충주창고임대 · 공장·창고 임대 (https://jungbubudongsan.co.kr/factory.html)
 - 충주 산업단지 공장 임대 (보증금 5,000만 원 / 월세 460만 원): 전체 5,386㎡ 중 일부 임대, 건물 760㎡
@@ -51,3 +51,28 @@
   A: 중부부동산 홈페이지(https://jungbubudongsan.co.kr/)에서 충주·진천·음성·제천·괴산·청주 공장·창고·토지 매물과 시그니처시티 오피스텔 매물을 확인하실 수 있습니다.
 - **Q: 공장·창고 매물 상담 및 현장 안내는 어떻게 받나요?**
   A: 대표 전화 043-851-9008 또는 010-3433-9015로 연락 주시면 원하는 면적과 조건에 맞춰 안내해 드립니다.
+
+## 매물별 페이지 (개별 매물 URL)
+### 공장·창고
+- 충주 공장 매매 10억원: https://jungbubudongsan.co.kr/chungju-factory-sale-10eok-3992.html
+- 충주 공장 매매 56억원: https://jungbubudongsan.co.kr/chungju-factory-sale-56eok.html
+- 충주 공장 매매 10억원: https://jungbubudongsan.co.kr/chungju-factory-sale-10eok-2996.html
+- 증평 공장 매매 36억원: https://jungbubudongsan.co.kr/jeungpyeong-factory-sale-36eok.html
+- 충주 공장 매매 60억원: https://jungbubudongsan.co.kr/chungju-factory-sale-60eok.html
+- 충주 공장 매매 20억원: https://jungbubudongsan.co.kr/chungju-factory-sale-20eok.html
+- 충주 산업단지 공장 매매 125억원: https://jungbubudongsan.co.kr/chungju-industrial-factory-sale-125eok.html
+- 충주 공장 매매 30억원: https://jungbubudongsan.co.kr/chungju-factory-sale-30eok.html
+- 충주 공장 매매 16억원: https://jungbubudongsan.co.kr/chungju-factory-sale-16eok.html
+- 충주 공장 매매 21억원: https://jungbubudongsan.co.kr/chungju-factory-sale-21eok.html
+- 음성 공장 매매 16억원: https://jungbubudongsan.co.kr/eumseong-factory-sale-16eok.html
+- 충주 산업단지 공장 임대 (일부 임대): https://jungbubudongsan.co.kr/chungju-industrial-factory-rent-460.html
+- 충주 공장 임대: https://jungbubudongsan.co.kr/chungju-factory-rent-190.html
+- 충주 창고 임대: https://jungbubudongsan.co.kr/chungju-warehouse-rent-120.html
+### 토지·공장용지
+- 제천 공장용지 매매 19억 5,000만원: https://jungbubudongsan.co.kr/jecheon-factory-land-sale.html
+### 오피스텔·원룸
+- 충주 오피스텔 임대 5층: https://jungbubudongsan.co.kr/seochungju-officetel-rent-5f-35.html
+- 충주 오피스텔 임대 8층: https://jungbubudongsan.co.kr/seochungju-officetel-rent-8f-40.html
+- 충주 오피스텔 임대 8층: https://jungbubudongsan.co.kr/seochungju-officetel-rent-8f-43.html
+- 충주 오피스텔 임대 8층: https://jungbubudongsan.co.kr/seochungju-officetel-rent-8f-35.html
+- 충주 오피스텔 임대 10층: https://jungbubudongsan.co.kr/seochungju-officetel-rent-10f-42.html
