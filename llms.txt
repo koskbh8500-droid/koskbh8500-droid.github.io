@@ -39,6 +39,7 @@
 - 충주 산업단지 공장 임대 (보증금 5,000만 원 / 월세 460만 원): 전체 5,386㎡ 중 일부 임대, 건물 760㎡
 - 충주 공장 임대 (보증금 2,000만 원 / 월세 190만 원): 토지 800㎡ / 건물 377㎡
 - 충주 창고 임대 (보증금 2,000만 원 / 월세 120만 원 · 건물 내부 화장실·사무실 완비 · 바닥 에폭시 마감 · 전력 5kW · 입주 시기 협의): 토지 1,743㎡ / 건물 198㎡
+- 충주 창고 임대 (보증금 2,000만 원 / 월세 150만 원 · 신축 · 2027년 1월 사용승인 예정 · 2027년 2월 초중순 입주 가능 · 내부 화장실 1개 · 바닥 에폭시 마감 · 전력 5kW · 주차 2대): 토지 3,828㎡ 중 일부 임대 / 건물 198㎡
 
 ### 제천공장용지매매 · 토지 (https://jungbubudongsan.co.kr/land.html)
 - 제천 공장용지 매매 (19억 5,000만 원): 토지 10,214㎡
@@ -55,7 +56,7 @@
 ## 지역별 전용 페이지
 - 충주공장매매 (충주 공장 매매 9건, 10억~125억원): https://jungbubudongsan.co.kr/chungju-factory-sale.html
 - 음성공장매매 (음성 공장 매매 1건, 16억원·전력 450kW·음성IC 9km): https://jungbubudongsan.co.kr/eumseong-factory-sale.html
-- 충주공장임대·충주창고임대 (충주 공장·창고 임대 3건, 월세 120만~460만원): https://jungbubudongsan.co.kr/chungju-factory-rent.html
+- 충주공장임대·충주창고임대 (충주 공장·창고 임대 4건, 월세 120만~460만원): https://jungbubudongsan.co.kr/chungju-factory-rent.html
 - 음성공장임대 (현재 등록 매물 없음, 조건 상담 가능): https://jungbubudongsan.co.kr/eumseong-factory-rent.html
 
 ## 매물별 페이지 (개별 매물 URL)
@@ -74,6 +75,7 @@
 - 충주 산업단지 공장 임대 (일부 임대): https://jungbubudongsan.co.kr/chungju-industrial-factory-rent-460.html
 - 충주 공장 임대: https://jungbubudongsan.co.kr/chungju-factory-rent-190.html
 - 충주 창고 임대: https://jungbubudongsan.co.kr/chungju-warehouse-rent-120.html
+- 충주 창고 임대 (신축·일부 임대): https://jungbubudongsan.co.kr/chungju-warehouse-rent-150.html
 ### 토지·공장용지
 - 제천 공장용지 매매 19억 5,000만원: https://jungbubudongsan.co.kr/jecheon-factory-land-sale.html
 ### 오피스텔·원룸
