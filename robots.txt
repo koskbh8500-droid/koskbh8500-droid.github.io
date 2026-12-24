@@ -3,5 +3,4 @@ Allow: /
 
 Sitemap: https://jungbubudongsan.co.kr/sitemap.xml
 
-#DaumWebMasterTool:5712ca65c474c3b693ba093039ec46cfe1927645873932aeb0cec0f73cd289ae:ubzIveTGtsxhBV8rQHuYmA==
 #DaumWebMasterTool:f890e10b7e240c71091d7106b74863f1e9427ead8bd910fe204daa0735709256:h3eFpSw+Zii7FXTJQZJnsQ==
