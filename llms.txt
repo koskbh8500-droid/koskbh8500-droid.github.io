@@ -19,7 +19,7 @@
 - 충주·충북(진천·음성·제천·괴산·청주·증평) 및 전국 공장·창고·산업용지 매매 및 임대
 - 서충주신도시(주덕읍) 시그니처시티 오피스텔 임대
 
-## 홈페이지 주요 매물 요약 (2026-12-24 기준)
+## 홈페이지 주요 매물 요약 (2026-12-26 기준)
 
 ### 충주공장매매 · 음성공장매매 · 공장·창고 매매 (https://jungbubudongsan.co.kr/factory.html)
 - 충주 산업단지 공장 매매 (125억 원(건물분 부가세 별도)): 토지 17,688㎡ / 건물 14,245.18㎡
@@ -34,6 +34,7 @@
 - 충주 공장 매매 (10억 원(건물분 부가세 별도)): 토지 2,996㎡ / 건물 944.67㎡
 
 - 음성 공장 매매 (16억 원(건물분 부가세 별도) · 음성공장매매 · 전력 450kW · 호이스트 1.8톤 · 위험물창고 1동 · 지하수 · 평택제천고속도로 음성IC 9km · 즉시입주 가능): 토지 7,093㎡ / 건물 1,402.8㎡ · 계획관리지역 · 공장용지
+- 음성 공장 매매 (15억 5,000만 원(건물분 부가세 별도) · 음성공장매매 · 전력 50kW · 지하수 · 개별입지 · 6m 도로 접 · 고속도로 IC 6km · 사무실·실험실·기숙사 · 즉시입주 가능): 토지 8,253㎡(약 2,497평) / 건물 1,474.00㎡(약 446평) · 계획관리지역·생산관리지역 · 공장용지·임야
 
 ### 충주공장임대 · 충주창고임대 · 공장·창고 임대 (https://jungbubudongsan.co.kr/factory.html)
 - 충주 산업단지 공장 임대 (보증금 5,000만 원 / 월세 460만 원(부가세 별도)): 전체 5,386㎡ 중 일부 임대, 건물 760㎡
@@ -56,7 +57,7 @@
 
 ## 지역별 전용 페이지
 - 충주공장매매 (충주 공장 매매 9건, 10억~125억원(건물분 부가세 별도)): https://jungbubudongsan.co.kr/chungju-factory-sale.html
-- 음성공장매매 (음성 공장 매매 1건, 16억원(건물분 부가세 별도)·전력 450kW·음성IC 9km): https://jungbubudongsan.co.kr/eumseong-factory-sale.html
+- 음성공장매매 (음성 공장 매매 2건, 15억 5,000만원~16억원(건물분 부가세 별도)): https://jungbubudongsan.co.kr/eumseong-factory-sale.html
 - 충주공장임대·충주창고임대 (충주 공장·창고 임대 4건, 월세 120만~460만원(부가세 별도)): https://jungbubudongsan.co.kr/chungju-factory-rent.html
 - 음성공장임대 (현재 등록 매물 없음, 조건 상담 가능): https://jungbubudongsan.co.kr/eumseong-factory-rent.html
 
@@ -73,6 +74,7 @@
 - 충주 공장 매매 16억원(건물분 부가세 별도): https://jungbubudongsan.co.kr/chungju-factory-sale-16eok.html
 - 충주 공장 매매 21억원(건물분 부가세 별도): https://jungbubudongsan.co.kr/chungju-factory-sale-21eok.html
 - 음성 공장 매매 16억원(건물분 부가세 별도): https://jungbubudongsan.co.kr/eumseong-factory-sale-16eok.html
+- 음성 공장 매매 15억 5,000만원(건물분 부가세 별도): https://jungbubudongsan.co.kr/eumseong-factory-sale-15-5eok.html
 - 충주 산업단지 공장 임대 (일부 임대): https://jungbubudongsan.co.kr/chungju-industrial-factory-rent-460.html
 - 충주 공장 임대: https://jungbubudongsan.co.kr/chungju-factory-rent-190.html
 - 충주 창고 임대: https://jungbubudongsan.co.kr/chungju-warehouse-rent-120.html
