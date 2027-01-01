@@ -732,6 +732,9 @@
   .empty-box{background:var(--surface);border:1px dashed var(--line);border-radius:var(--radius);padding:28px 24px;margin:26px 0;text-align:center}
   .empty-box b{font-size:19px}
   .empty-box p{color:var(--muted);line-height:1.65}
+
+  .top-blog{display:none}
+  @media (max-width:900px){.top-blog{display:inline-flex;align-items:center;margin-left:auto;color:#dbe7f5;text-decoration:none;font-weight:800;font-size:15px;padding:10px 6px;min-height:44px}.top-blog+.top-call{margin-left:4px}}
 </style>
 <style>
   /* 지역 페이지: 매물 카드가 첫 화면에 보이도록 히어로를 압축 (2026-12-24)
@@ -807,9 +810,11 @@
       <a href="factory.html">공장·창고</a>
       <a href="land.html">토지·공장용지</a>
       <a href="officetel.html">오피스텔·원룸</a>
+      <a href="blog/">블로그</a>
       <a href="about.html">회사소개</a>
       <a href="about.html#contact">연락처</a>
     </nav>
+    <a class="top-blog" href="blog/">블로그</a>
     <a class="top-call" href="tel:043-851-9008">☎ 043-851-9008</a>
   </div>
 </header>
